@@ -88,6 +88,30 @@ Incluye funcionalidades como:
 
 ---
 
+## 🅿️ Proyecto SCIA
+
+Sistema para el control de estacionamientos y AutoMac de locales gastronómicos, con cámaras que leen patentes y sensores en cada ventanilla.
+
+Incluye funcionalidades como:
+
+- Vehículos dentro del local y tiempo de permanencia
+- Detección de vehículos que exceden la permanencia
+- Estado de las ventanillas de AutoMac en tiempo real
+- Historial y búsqueda por patente
+- Reportes y métricas de ocupación
+- Panel web instalable en el celular
+- Y más
+
+### Repositorios
+
+- [SCIA Back](https://github.com/VirtualisaDevTeam/scia-back)
+- [SCIA UI](https://github.com/VirtualisaDevTeam/scia-ui)
+- [SCIA Server Config](https://github.com/VirtualisaDevTeam/scia-server-config)
+
+📄 [Ver la documentación del proyecto](https://github.com/VirtualisaDevTeam/scia-back#readme)
+
+---
+
 ## 🔒 Proyecto WebLocker
 
 Aplicación Android desarrollada para funcionar como un navegador de acceso controlado a un único sistema web interno. Utiliza una `WebView` a pantalla completa, con configuración protegida por PIN administrativo.
